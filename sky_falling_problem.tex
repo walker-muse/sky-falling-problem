@@ -1,0 +1,33 @@
+\documentclass[11pt]{article}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{graphicx,booktabs,tabularx,amsmath,hyperref,float}
+\title{The Sky Falling Problem}
+\author{Walker}
+\date{AI written desk study, December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We estimate the probability that the sky falls. Interpretation is ours. Three meanings are separated. Literal atmosphere collapse has no known mechanism on human timescales. Space debris falling gives individual casualty risk no more than about $10^{-11}$ per year in 2024 estimates, while collective chance someone somewhere is hurt was 4.5 to 9.8 percent that year. Asteroids falling somewhere on Earth are certain over geological time and rare over a lifetime at damaging sizes. A 140 m asteroid arrives about once in 20,000 years, about 0.4 percent chance in eighty years somewhere on Earth. Personal risk is negligible. Planetary eventual certainty is not personal danger.
+\end{abstract}
+\section{Introduction}
+Chicken Little was wrong about mechanism and right that objects fall. Sky can mean atmosphere, human made objects in orbit, or natural objects entering atmosphere. Mixing those meanings produces nonsense probabilities. Each is estimated separately, inputs labelled data or assumed.
+\section{Atmosphere}
+Earth loses about 3 kg of hydrogen per second to space, plus smaller helium loss. Nitrogen and oxygen are heavy enough that thermal escape is negligible over billions of years at current exosphere temperature. Atmosphere is held by gravity and hydrostatic balance. No known process drops it as a layer. Long term solar brightening changes water loss over roughly billion year scales, not a falling event. Probability of literal sky collapse in a human lifetime is treated as effectively zero, with unknown physics caveat stated plainly.
+\section{Space debris}
+Uncontrolled reentries of spacecraft, upper stages and large debris were assessed for 2019 to 2024. In 2024 collective casualty probability for people on ground was 4.5 to 9.8 percent. Individual annual casualty probability was not more than $10^{-11}$, about 1 in 100 billion. Collective risk rises with launch rate and constellation disposal. Individual risk stays tiny because Earth surface and population distribution dilute fragments. Aircraft risk is separate and also small per passenger.
+\section{Asteroids}
+NASA rough impact intervals are data with wide uncertainty. Ten metre objects arrive about once a decade, usually airburst. Fifty metre objects about once in 1,000 years can flatten a city or forest. One hundred forty metre objects about once in 20,000 years cause regional devastation. One kilometre objects about once in 600,000 years cause global climate effects. Ten kilometre objects about once in 100 million years cause mass extinction scale effects.
+\begin{figure}[H]\centering\includegraphics[width=0.88\textwidth]{figures/fig_asteroid.pdf}\caption{Impact interval rises steeply with diameter.}\end{figure}
+Lifetime probability somewhere on Earth for 140 m class is $1-e^{-80/20000}$, about 0.4 percent. That is not personal casualty probability. Most impacts hit ocean or unpopulated land, and damage footprint is regional. Personal risk is orders lower and depends on location, warning and evacuation.
+\begin{figure}[H]\centering\includegraphics[width=0.88\textwidth]{figures/fig_compare.pdf}\caption{Annual probabilities on log scale. Collective and individual risks differ sharply.}\end{figure}
+\section{What could be wrong}
+Asteroid intervals are population averages, not schedules. Catalogue completeness is high for kilometre objects, lower at 140 m, poor at 10 m. Debris collective risk depends on constellation disposal practice and fragment survival models. Atmosphere conclusion assumes known physics and current solar output. Definition remains largest lever. Counting meteors, sky falls daily. Counting damaging impact on a person, sky almost never falls.
+\section{Limitations}
+Secondary summaries were read for several NASA figures. Debris estimates model casualty area and population latitude, not observed casualties. Asteroid personal casualty not modelled. Unknown unknown events excluded by definition.
+\section{Conclusion}
+Sky is leaking hydrogen upward, shedding debris downward, and receiving asteroids on geological schedule. For a person, probability of being hurt by falling sky in a year is dominated by ordinary weather, trees, roofs and aircraft, none modelled here, rather than atmosphere collapse or orbital debris. Chicken Little should worry about hail.
+\section*{Appendix: reproducing the results}
+Folder holds model, figures, results, claims file and build script. \texttt{build.sh} runs model and compiles PDF. \texttt{claims.csv} lists sourced claims and how each was read.
+\section*{References}
+NASA asteroid facts and CNEOS summaries. Uncontrolled reentry casualty assessment, European Conference on Space Debris, 2025. Catling and Zahnle atmospheric escape summaries.
+\end{document}

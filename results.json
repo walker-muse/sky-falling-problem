@@ -1,0 +1,46 @@
+{
+  "asteroids": [
+    {
+      "size_m": 10.0,
+      "years_per_event": 10.0,
+      "annual_probability": 0.1,
+      "lifetime80_probability": 0.9996645373720975
+    },
+    {
+      "size_m": 20.0,
+      "years_per_event": 75.0,
+      "annual_probability": 0.013333333333333334,
+      "lifetime80_probability": 0.6558462131345877
+    },
+    {
+      "size_m": 50.0,
+      "years_per_event": 1000.0,
+      "annual_probability": 0.001,
+      "lifetime80_probability": 0.07688365361336424
+    },
+    {
+      "size_m": 140.0,
+      "years_per_event": 20000.0,
+      "annual_probability": 5e-05,
+      "lifetime80_probability": 0.0039920106560084045
+    },
+    {
+      "size_m": 1000.0,
+      "years_per_event": 600000.0,
+      "annual_probability": 1.6666666666666667e-06,
+      "lifetime80_probability": 0.00013332444483937778
+    },
+    {
+      "size_m": 10000.0,
+      "years_per_event": 100000000.0,
+      "annual_probability": 1e-08,
+      "lifetime80_probability": 7.999996799457065e-07
+    }
+  ],
+  "debris_individual_annual_upper": 1e-11,
+  "debris_collective_2024": [
+    0.045,
+    0.098
+  ],
+  "hydrogen_loss_kg_s": 3.0
+}

@@ -1,0 +1,9 @@
+claim,value,basis,source_or_reason,how_read
+140 m asteroid interval,about 20000 years,Data,NASA rough figures via secondary summaries,Search result summary
+10 m asteroid interval,about 10 years,Data,NASA rough figures,Search result summary
+50 m asteroid interval,about 1000 years,Data,NASA rough figures,Search result summary
+1 km asteroid interval,about 600000 years,Data,NASA rough figures range,Search result summary
+Debris individual casualty,not more than 1e-11 per year in 2024,Data,Uncontrolled reentry casualty assessment,Search result abstract
+Debris collective casualty,4.5 to 9.8 percent in 2024,Data,Uncontrolled reentry casualty assessment,Search result abstract
+Hydrogen escape,about 3 kg per second,Data,Catling and Zahnle via secondary summary,Search result summary
+Atmosphere collapse mechanism,none known human timescale,Calculated,Jeans escape retention for nitrogen oxygen,Derived in text
